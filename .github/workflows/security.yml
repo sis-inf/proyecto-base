@@ -1,0 +1,17 @@
+name: Security scan
+
+on:
+  push:
+    branches: [dev]
+  pull_request:
+    branches: [main]
+
+jobs:
+  security:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ejecutar análisis de seguridad
+        uses: github/codeql-action/init@v3
+        with:
+          languages: auto

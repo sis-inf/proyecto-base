@@ -1,2 +1,22 @@
-# proyecto-base
-Plantilla de Proyectos Carrera de Ingeniería de Sistemas e Ingeniería Informática - Facultad Nacional de Ingeniería - Universidad Técnica de Oruro
+# [Nombre del Proyecto]
+
+> Una línea que describe qué hace el proyecto.
+
+## ¿Qué es?
+
+## ¿Para quién es?
+
+## ¿Qué problema resuelve?
+
+## Instalación
+
+## Uso rápido
+
+## Documentación
+Ver la carpeta [docs/](docs/)
+
+## Contribuir
+Ver [CONTRIBUTING.md](CONTRIBUTING.md)
+
+## Licencia
+MIT — ver [LICENSE](LICENSE)
